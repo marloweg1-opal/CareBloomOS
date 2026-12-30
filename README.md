@@ -71,6 +71,8 @@ Created and creatively directed by **Junior Gilmore** as a family passion projec
 
 CareBloom celebrates the animation, games, art, and storytelling traditions that inspired it. Those inspirations are acknowledged as influences, not claimed as original CareBloom intellectual property. Individual assets, contributors, and licenses should receive explicit provenance and credit as the public repository develops.
 
+**December 30, 2026 update:** CareBloomOS continues to develop a distinct visual language and authored desktop experience. Related local Windows experimentation with responsive window presentation, layered interfaces and realm visuals informs the design, but HEXSEED's working customizations are not evidence of a standalone CareBloomOS release. Standalone packaging, second-computer validation and task-based accessibility testing remain open.
+
 ## 🌱 Status
 
 **An evolving creative and technical project.** Worldbuilding, visual identity, character concepts, assets, UI architecture, and implementation work are at different stages of maturity. This public front door introduces the vision; it does not promise a finished downloadable operating system or a complete release.
